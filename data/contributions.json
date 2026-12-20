@@ -1,17 +1,17 @@
 {
   "username": "utsavsomaiya",
-  "generated_at": "2026-12-19T12:16:31Z",
+  "generated_at": "2026-12-20T12:24:49Z",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
-  "total_contributions": 3533,
-  "active_days": 349,
-  "avg_per_active_day": 10.1,
+  "total_contributions": 3545,
+  "active_days": 345,
+  "avg_per_active_day": 10.3,
   "current_streak": {
-    "length": 18,
+    "length": 19,
     "start": "2026-12-02",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "longest_streak": {
     "length": 154,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 68
+      "total": 55
     },
     {
       "month": "2026-01",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 243
+      "total": 268
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 6
-    },
-    {
-      "date": "2025-12-17",
-      "count": 2
-    },
-    {
-      "date": "2025-12-18",
-      "count": 1
-    },
-    {
-      "date": "2025-12-19",
-      "count": 1
-    },
-    {
-      "date": "2025-12-20",
-      "count": 3
-    },
     {
       "date": "2025-12-21",
       "count": 3
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-12-19",
+      "count": 25
+    },
+    {
+      "date": "2026-12-20",
       "count": 7
     }
   ]
